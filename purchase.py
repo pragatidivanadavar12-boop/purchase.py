@@ -9,7 +9,7 @@ def price(product_name):
     amount = 400
   return amount
 if __name__ == "__main__":
-  product_name = input("Enter the product name: ")
+  product_name ="shoes"
   total = price(product_name)
   quantity = int(input("Enter quantity: "))
   final = quantity * total
